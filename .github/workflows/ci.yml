@@ -1,4 +1,4 @@
-#Goal: Build the image for devboard forntend and push to docker hubs
+#Goal: Build the image for devboard forntend and push to docker hubs___
 name: CI
 
 on: 
