@@ -7,10 +7,12 @@ on:
       workflow: ['CI']
       types: [completed]
       branches: 
-          - 'advanced'
+          - advanced
+      workflow_dispatch:
 
 jobs:
     deploy:
+        if: github.event.workflow_run.conclusion == 'success'
         runs-on: self-hosted
         steps:
             - name: Code Checkout
