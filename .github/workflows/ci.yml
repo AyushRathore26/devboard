@@ -1,5 +1,5 @@
-#Goal - I have to Lint,Build, Test the code for Frontend & Backend
-#Then push the images to DockerHub
+#Goal - I have to Lint,Build, Test the code for Frontend & Backend.
+#Then push the images to DockerHub.
 
 name: CI
 
